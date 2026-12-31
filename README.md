@@ -10,7 +10,7 @@ Polski system operacyjny **HAMSTER OS** — neonowy wygląd HAMSTER TECH, własn
 
 ## Pobieranie
 
-Najnowszą wersję ISO pobierzesz z zakładki **[Releases](https://github.com/hamstertech-pl/HAMSTER-OS/releases)**.
+Najnowsza wersja: **HAMSTER OS v0.8.2 Neon** — pobierz ISO z wydania **[v0.8.2](https://github.com/hamstertech-pl/HAMSTER-OS/releases/tag/v0.8.2)** (wszystkie wersje: **[Releases](https://github.com/hamstertech-pl/HAMSTER-OS/releases)**).
 
 - **VirtualBox:** utwórz maszynę z 1536 MB RAM, włącz EFI, podepnij pobrane ISO jako napęd optyczny i uruchom.
 - **Pendrive:** nagraj ISO na pendrive (np. programem Rufus lub balenaEtcher) i uruchom komputer z pendrive'a.
@@ -52,6 +52,7 @@ Konto: `hamster` · hasło: `hamster`
 - Sklep z aplikacjami i grami, każda z własną neonową ikoną wektorową
 - Prawdziwe instalowanie aplikacji z repozytorium Debiana, z paskiem postępu
 - Kategorie, wyszukiwarka i zakładka „Co nowego"
+- Zainstalowana aplikacja od razu pojawia się w menu START i w wyszukiwarce, bez restartu
 
 ![HAMSTER Store](assets/sklep.png)
 
