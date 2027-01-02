@@ -10,7 +10,7 @@ Polski system operacyjny **HAMSTER OS** — neonowy wygląd HAMSTER TECH, własn
 
 ## Pobieranie
 
-Najnowsza wersja: **HAMSTER OS v1.0 Neon** — pobierz ISO z wydania **[v1.0](https://github.com/hamstertech-pl/HAMSTER-OS/releases/tag/v0.8.2)** (wszystkie wersje: **[Releases](https://github.com/hamstertech-pl/HAMSTER-OS/releases)**).
+Najnowsza wersja: **HAMSTER OS v1.1 Neon** — pobierz ISO z wydania **[v1.1](https://github.com/hamstertech-pl/HAMSTER-OS/releases/tag/v1.1)** (wszystkie wersje: **[Releases](https://github.com/hamstertech-pl/HAMSTER-OS/releases)**).
 
 - **VirtualBox:** utwórz maszynę z 1536 MB RAM, włącz EFI, podepnij pobrane ISO jako napęd optyczny i uruchom.
 - **Pendrive:** nagraj ISO na pendrive (np. programem Rufus lub balenaEtcher) i uruchom komputer z pendrive'a.
